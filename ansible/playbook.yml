@@ -1,0 +1,6 @@
+- name: Provision Umami full container stack
+  hosts: umami
+  become: true
+  roles:
+    - umami
+
